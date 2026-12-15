@@ -1,0 +1,1 @@
+This project is about a company's revenue contribution which is totally uneven because of the unclear view of the products importance. So the company wants to have a clear view about these products which needs replenishments or growth potential ideas also wants some classification of products that comes under top, mid and bottom tier.
